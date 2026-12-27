@@ -1,5 +1,7 @@
 # INTAKE (папка `paleta`; колишні Stackraft / Палета) — правила для роботи в будь-якому чаті
 
+> **З 27.12.2026 код живе в `install-pixel/intake`, гілка `main`, проєкт у корені** (колишня тека `paleta/`, колишня гілка `claude/pallet-calculator-app-f6pfwu` в `install-pixell`). Старі шляхи й гілки нижче читати з цією поправкою.
+
 ## Стан на 16.12.2026 (версія 1.18.0, versionCode 47) — читати першим
 
 **Зроблено й зібрано** (APK — реліз `paleta-latest`, усе в гілці `claude/pallet-calculator-app-f6pfwu`):
@@ -31,7 +33,7 @@
   (і `:app:testDebugUnitTest :app:lintDebug`, як у CI) — перевірити перед пушем.
   Знімки CI (`paleta-screens.zip` у релізі) — вид зверху й 3D в усіх темах і мовах; відео від користувача — розбирати ffmpeg-кадрами.
 - CI часто падає на Maven Central 429 (robolectric nativeruntime) — це не код: почекати ~5 хв і
-  `gh api -X POST repos/install-pixel/install-pixell/actions/runs/<id>/rerun-failed-jobs`.
+  `gh api -X POST repos/install-pixel/intake/actions/runs/<id>/rerun-failed-jobs`.
 - У workflow `cancel-in-progress`: новий пуш скасовує поточну збірку (і перезапуск старої — новішу). Пушити, коли збірка
   не потрібна, або пам'ятати про це.
 - Кожна версія — підняти `versionCode`/`versionName` у `app/build.gradle.kts`; рядки — у трьох `values*/strings.xml`

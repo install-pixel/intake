@@ -4,8 +4,8 @@
 поміститься на палету 1,20 × 0,80, показує розкладку шару зверху й у 3D і заповнює бланк — копію паперової
 «Картки нового артикулу».
 
-- Версія 1.0.0 (постійний реліз): `https://github.com/install-pixel/install-pixell/releases/tag/paleta-v1.0.0`
-- Найновіша збірка (завжди): `https://github.com/install-pixel/install-pixell/releases/download/paleta-latest/INTAKE.apk`
+- Версія 1.0.0 (постійний реліз): `https://github.com/install-pixel/intake/releases/tag/paleta-v1.0.0`
+- Найновіша збірка (завжди): `https://github.com/install-pixel/intake/releases/download/paleta-latest/INTAKE.apk`
   (старі назви `Stackraft.apk` і `Paleta.apk` теж працюють)
 
 ## Що вміє
